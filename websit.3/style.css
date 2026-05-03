@@ -1,0 +1,245 @@
+body {
+
+    margin: 0;
+
+    font-family: 'Cairo', sans-serif;
+
+    direction: rtl;
+
+    background: linear-gradient(135deg, #020617, #0f172a);
+
+    color: white;
+
+}
+
+/* الهيدر */
+
+header {
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+/* الناف */
+
+nav {
+
+    text-align: center;
+
+    padding: 10px;
+
+}
+
+nav a {
+
+    color: #38bdf8;
+
+    margin: 10px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+nav a:hover {
+
+    color: #facc15;
+
+}
+
+/* الهيرو */
+
+.hero {
+
+    height: 350px;
+
+    background: url("https://images.unsplash.com/photo-1558611848-73f7eb4001a1") no-repeat center/cover;
+
+    position: relative;
+
+}
+
+.overlay {
+
+    background: rgba(0,0,0,0.6);
+
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+.overlay button {
+
+    padding: 10px 20px;
+
+    border: none;
+
+    background: #38bdf8;
+
+    color: black;
+
+    font-size: 18px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+}
+
+.overlay button:hover {
+
+    background: #facc15;
+
+}
+
+/* أقسام */
+
+section {
+
+    padding: 40px;
+
+    text-align: center;
+
+}
+
+/* الكروت */
+
+.cards {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.card {
+
+    background: #1e293b;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    width: 250px;
+
+    transition: 0.4s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-10px) scale(1.05);
+
+    background: #334155;
+
+}
+
+/* الصور */
+
+.card img {
+
+    width: 100%;
+
+    border-radius: 10px;
+
+}
+
+/* الاشتراكات */
+
+.price button {
+
+    margin-top: 10px;
+
+    padding: 8px 15px;
+
+    border: none;
+
+    background: #38bdf8;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+
+.highlight {
+
+    border: 2px solid #facc15;
+
+}
+
+/* أنيميشن */
+
+.fade {
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    animation: fadeIn 1s forwards;
+
+}
+
+@keyframes fadeIn {
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+/* واتساب */
+
+.whatsapp {
+
+    position: fixed;
+
+    bottom: 20px;
+
+    left: 20px;
+
+    background: #25D366;
+
+    color: white;
+
+    font-size: 25px;
+
+    padding: 15px;
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+}
+
+/* الفوتر */
+
+footer {
+
+    text-align: center;
+
+    padding: 15px;
+
+    margin-top: 20px;
+
+}
